@@ -56,10 +56,9 @@ def runMain(robot: Robot):
     #     robot.SecondArm.run_target(50, 45, wait=True)
 
  
-    Actions.forward(700)
-    robot.MainArm.run_angle(500, -130)
-    Actions.right(10)
-    Actions.forward(20)
+    Actions.forward(880)
+    robot.MainArm.run_angle(800, 200)
+
     # assert robot.SecondArm is not None
     # run_arm_angle(robot.SecondArm, 50, 45, wait=True)
     #Actions.right(45)
