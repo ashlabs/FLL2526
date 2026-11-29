@@ -30,7 +30,7 @@ def runMain(robot: Robot):
 	# Launched with: 45 degree jig
 
 	# Drive to mission
-	Sounds.play_waypoint_ding_dong()
+	Sounds.play_robot_moving_ding_dong()
 	Actions.forward(100)
 	Sounds.play_waypoint_ding_dong()
 	Actions.left(14)
@@ -45,17 +45,30 @@ def runMain(robot: Robot):
 	# 	while robot.MatColorSensor.color() != Color.WHITE:
 			# robot.Base.stop()
 		
+	Actions.backward(10)
+	Sounds.play_default_fast_ding_dong()
+	if robot.SecondArm is not None:
+		robot.SecondArm.run_target(robot.ArmSpeed, -70)
+	Sounds.play_default_fast_ding_dong()
+	Actions.forward(20)
 	Sounds.play_default_ding_dong()
-
-	Actions.forward(190) # lift up
+	if robot.SecondArm is not None:
+		robot.SecondArm.run_target(robot.ArmSpeed, -40)
+	Sounds.play_default_fast_ding_dong()
+	Actions.backward(20)
+	Sounds.play_default_fast_ding_dong()
+	if robot.SecondArm is not None:
+		robot.SecondArm.run_target(robot.ArmSpeed, 0)
+	Sounds.play_default_ding_dong()
+	Actions.forward(210) # lift up
 	Sounds.play_waypoint_ding_dong()
 
 	# Do mission
 
 	# Sounds.play_waypoint_ding_dong()
-	# if robot.MainArm is not None and robot.SecondArm is not None:
+	# if robot.SecondArm is not None and robot.SecondArm is not None:
 
-	# 	robot.MainArm.run_target(55, 60, wait=False)
+	# 	robot.SecondArm.run_target(55, 60, wait=False)
 	# 	robot.SecondArm.run_target(55, 60, wait=True)
 
 	# 	Sounds.play_waypoint_ding_dong()
@@ -65,7 +78,7 @@ def runMain(robot: Robot):
 		
 	# 	Sounds.play_waypoint_ding_dong()
 
-	# 	robot.MainArm.run_target(55, 60, wait=False)
+	# 	robot.SecondArm.run_target(55, 60, wait=False)
 	# 	robot.SecondArm.run_target(55, 60, wait=True)
 
 	Sounds.play_waypoint_ding_dong()
@@ -75,9 +88,9 @@ def runMain(robot: Robot):
 	Actions.backward(160)
 	
 	Sounds.play_waypoint_ding_dong()
-	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(55, 0, wait=False)
-		robot.SecondArm.run_target(55, 0, wait=True)
+	# if robot.SecondArm is not None and robot.SecondArm is not None:
+	# 	robot.SecondArm.run_target(55, 0, wait=False)
+	# 	robot.SecondArm.run_target(55, 0, wait=True)
 
 	robot.reset()
 	wait(100)

@@ -75,9 +75,9 @@ def runMain(robot: Robot):
 	Actions.backward(160)
 	
 	Sounds.play_waypoint_ding_dong()
-	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(55, 0, wait=False)
-		robot.SecondArm.run_target(55, 0, wait=True)
+	# if robot.MainArm is not None and robot.SecondArm is not None:
+	# 	robot.MainArm.run_target(55, 0, wait=False)
+	# 	robot.SecondArm.run_target(55, 0, wait=True)
 
 	robot.reset()
 	wait(100)
