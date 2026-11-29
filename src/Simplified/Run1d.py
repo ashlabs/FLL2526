@@ -48,17 +48,17 @@ def runMain(robot: Robot):
 	Actions.backward(10)
 	Sounds.play_default_fast_ding_dong()
 	if robot.SecondArm is not None:
-		robot.SecondArm.run_target(robot.ArmSpeed, -70)
+		robot.SecondArm.run_target(robot.ArmSpeed, -75)
 	Sounds.play_default_fast_ding_dong()
-	Actions.forward(20)
+	Actions.forward(50)
 	Sounds.play_default_ding_dong()
 	if robot.SecondArm is not None:
-		robot.SecondArm.run_target(robot.ArmSpeed, -40)
+		robot.SecondArm.run_target(robot.ArmSpeed, -35)
 	Sounds.play_default_fast_ding_dong()
-	Actions.backward(20)
+	Actions.backward(50)
 	Sounds.play_default_fast_ding_dong()
 	if robot.SecondArm is not None:
-		robot.SecondArm.run_target(robot.ArmSpeed, 0)
+		robot.SecondArm.run_target(robot.ArmSpeed, 30)
 	Sounds.play_default_ding_dong()
 	Actions.forward(210) # lift up
 	Sounds.play_waypoint_ding_dong()
