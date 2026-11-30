@@ -36,8 +36,8 @@ def runMain(robot: Robot):
 	Actions.forward(435)
 
 	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(robot.getArmSpeed(), 0, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed(), 0, wait=True)
+		robot.MainArm.run_target(robot.getArmSpeed(), 10, wait=False)
+		robot.SecondArm.run_target(robot.getArmSpeed(), 10, wait=True)
 
 	Actions.backward(48)
 
@@ -52,20 +52,24 @@ def runMain(robot: Robot):
 	# Try 2
 	
 	if robot.MainArm is not None and robot.SecondArm is not None:
-			robot.MainArm.run_target(robot.getArmSpeed(), 90, wait=False)
-			robot.SecondArm.run_target(robot.getArmSpeed(), 90, wait=True)
+		robot.MainArm.run_target(robot.getArmSpeed(), 90, wait=False)
+		robot.SecondArm.run_target(robot.getArmSpeed(), 90, wait=True)
+	
+	Actions.forward(435)
 
-	robot.setSpeed(555)
-	
-	Actions.forward(440)
-	
 	if robot.MainArm is not None and robot.SecondArm is not None:
-			robot.MainArm.run_target(robot.getArmSpeed(), 0, wait=False)
-			robot.SecondArm.run_target(robot.getArmSpeed(), 0, wait=True)
-	
+		robot.MainArm.run_target(robot.getArmSpeed(), 10, wait=False)
+		robot.SecondArm.run_target(robot.getArmSpeed(), 10, wait=True)
+
+	Actions.backward(48)
+
+	if robot.MainArm is not None and robot.SecondArm is not None:
+		robot.MainArm.run_target(robot.getArmSpeed(), 0, wait=False)
+		robot.SecondArm.run_target(robot.getArmSpeed(), 0, wait=True)
+
 	robot.setSpeed(600)
-		
-	Actions.backward(448)
+	
+	Actions.backward(400)
 
 	# Drive to mission
 	# Sounds.play_waypoint_ding_dong()
