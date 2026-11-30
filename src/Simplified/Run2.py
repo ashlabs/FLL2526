@@ -1,6 +1,8 @@
 from Robot import Robot
 import Robot_config
 from pybricks.tools import wait
+
+import robot
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # To make the robot move forward, you can use Actions.forward(distance).
 # To make the robot move backward, you can use Actions.backward(distance).
@@ -27,52 +29,62 @@ def runMain(robot: Robot):
 	################################
 	# print(robot.MainArm.angle())
 
-	# wait(7000)
-	# Actions.forward(990)
-	# Actions.backward(900)
-	# wait(7000)
-	runs = [1,2]
 
+	Actions.forward(990)
+	Actions.backward(900)
+	runs = [1,2]
+	wait(10000)
 	################################
 	#first two reps of flying seeds
 	################################
-	# robot.MainArm.run_target(500, -43)
+	robot.MainArm.run_target(500, -43)
 	
-	# Actions.forward(415)
-	# for i in range(len(runs)): 
-	# 	robot.MainArm.run_angle(500,20)
+	Actions.forward(415)
+	for i in range(len(runs)): 
+		robot.MainArm.run_angle(500,20)
 
-	# 	Actions.backward(30)
+		Actions.backward(30)
 
-	# 	robot.MainArm.run_angle(500, 15)
+		robot.MainArm.run_angle(500, 15)
 
-	# 	Actions.backward(50)
+		Actions.backward(50)
 
-	# 	robot.MainArm.run_angle(500, -35)
+		robot.MainArm.run_angle(500, -35)
 
-	# 	Actions.forward(80)
+		Actions.forward(80)
 
 	################################
 	#Doing last rep of flying seeds	
 	################################
-	# robot.MainArm.run_angle(500,20)
+	robot.MainArm.run_angle(500,20)
 	
-	# Actions.backward(30)
+	Actions.backward(30)
 	
-	# robot.MainArm.run_angle(500, 15)
+	robot.MainArm.run_angle(500, 15)
 	
-	# Actions.backward(50)
+	Actions.backward(50)
 	
-	# robot.MainArm.run_angle(500, -35)
+	robot.MainArm.run_angle(500, -35)
 
 
-	# Actions.backward(400)
-
+	Actions.backward(400)
+	################################
+	#Trying to do lifting roof - DID NOT WORK
+	################################
+	wait(10000)
+	robot.Base.use_gyro(True)
 
 	Actions.forward(800)
 	Actions.left(90)
-	Actions.forward(200)
+	Actions.forward(210)
 	Actions.right(90)
+	Actions.forward(450)
+	Actions.right(35)
+	Actions.forward(680)
+
+	################################
+	#Going straight to other home - no doing any missions
+	################################
 
 
 if __name__ == "__main__":
