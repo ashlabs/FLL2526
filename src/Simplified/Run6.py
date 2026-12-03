@@ -26,10 +26,11 @@ def runMain(robot: Robot):
 	#Trying to do lifting roof - DID NOT WORK
 	################################
 	robot.Base.use_gyro(True)
-
+	robot.Base.settings(700,200)
 	Actions.forward(800)
+	robot.Base.settings(600,200)
 	Actions.left(90)
-	Actions.forward(210)
+	Actions.forward(215)
 	Actions.right(90)
 	Actions.forward(450)
 	Actions.right(35)
