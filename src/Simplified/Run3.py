@@ -1,6 +1,5 @@
 from Robot import Robot
 import Robot_config
-from pybricks.tools import wait
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # To make the robot move forward, you can use Actions.forward(distance).
@@ -34,26 +33,28 @@ def runMain(robot: Robot):
 	Actions.forward(750)
 	Actions.left(30)
 
-	Actions.backward(10)
-	if robot.SecondArm is not None:
-		robot.SecondArm.run_target(robot.ArmSpeed, -75)
-	Actions.forward(50)
-	if robot.SecondArm is not None:
-		robot.SecondArm.run_target(robot.ArmSpeed, -30)
-	Actions.backward(45)
-	Actions.forward(205) # lift up
+	Actions.forward(190) # lift up
 
+
+	# Do mission
 	robot.runCountdown(length=1, warning=1)
 
+
 	Actions.backward(160)
+	
 
 	robot.reset()
-	wait(100)
+
 
 	# Go back
+	
+
 	Actions.right(35)
+
 	robot.setSpeed(900)
+
 	Actions.backward(790)
+
 
 
 if __name__ == "__main__":
