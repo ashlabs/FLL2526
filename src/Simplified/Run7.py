@@ -1,6 +1,5 @@
 from Robot import Robot
 import Robot_config
-from pybricks.tools import wait
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # To make the robot move forward, you can use Actions.forward(distance).
@@ -48,13 +47,6 @@ def runMain(robot: Robot):
     # Pybricks default straight_speed is usually around 400-500 mm/s.
     #Change the straigth_speed
 
-
-    # robot.MainArm.run_angle(500, -50)
-
-    # Your movement actions will now run at the new slower speed
-    # if robot.SecondArm is not None:
-    #     robot.SecondArm.run_target(50, 45, wait=True)
-
     # Start run towards mycellium
     # Arm has to be touching the mat at start
     # Lift arm to the right height
@@ -72,20 +64,20 @@ def runMain(robot: Robot):
     Actions.forward(400)
     Actions.left(50)
     robot.Base.settings(
-        straight_speed=150,         # Slower linear speed (mm/s)
-        straight_acceleration=70,  # Slower acceleration (mm/s²)
-        turn_rate=150,              # Slower turning speed (deg/s)
-        turn_acceleration=125       # Slower turning acceleration (deg/s²)
+        straight_speed=150,         
+        straight_acceleration=70,  
+        turn_rate=150,              
+        turn_acceleration=125       
     )
     # Push leaves
     Actions.backward(138)
 
     # Start heading toward window to the past
     robot.Base.settings(
-        straight_speed=560,         # Slower linear speed (mm/s)
-        straight_acceleration=120,  # Slower acceleration (mm/s²)
-        turn_rate=150,              # Slower turning speed (deg/s)
-        turn_acceleration=125       # Slower turning acceleration (deg/s²)
+        straight_speed=560,         
+        straight_acceleration=120,  
+        turn_rate=150,              
+        turn_acceleration=125       
     )
     Actions.forward(25)
     Actions.left(90)
