@@ -15,24 +15,24 @@ import Robot_config
 # To access robot functions while not in this function, pass Actions.robot, robot, or Actions into the other function.
 # Call Actions.robot.Base.use_gyro(True) to turn the gyro on and Actions.robot.Base.use_gyro(False) to turn it off.
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+#This is da keystone species mission
 def runMain(robot: Robot):
 	Actions = robot.QuickFunctions
 
-	Actions.forward(500)
+	Actions.forward(520)
 
 	dropAndPush(robot)
 
-	Actions.forward(-500)
+	Actions.forward(-520)
 
 
 def dropAndPush(robot : Robot):
 	if robot.SecondArm is not None:
 		robot.SecondArm.reset_angle(0)
-		robot.SecondArm.run_target(500, -120)
+		robot.SecondArm.run_target(500, 120)
 		if robot.MainArm is not None:
-			robot.MainArm.run_angle(200, -360)
 			robot.MainArm.run_angle(200, 360)
+			robot.MainArm.run_angle(200, -360)
 		robot.SecondArm.run_target(100, 0)
 
 if __name__ == "__main__":
