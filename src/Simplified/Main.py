@@ -6,10 +6,12 @@ import Run2 # Reaching roots - Mission 05
 import Run3 # Tangled and Research Platform - Mission 08 and Mission 09
 import Run4 # Drone Survey - Mission 01
 import Run5 # Exploding seeds - Mission 02
-import Run6 # Biocentric Architecture - Mission 15
+import Run6 # Biocentric Architecture - Mission 15 and home base 2
+import Run7 # Humongous Fungus and Leafcutter Frenzy and window to the past - Mission 07, 06, and 11
+import Run8 # Forest Elder - Mission 12
 
 def main(robot : Robot):
-	RunSelector = BasicSelector(["~", 1, 2, 3, 4, 5, 6], autoAdvance=True)
+	RunSelector = BasicSelector(["~", 1, 2, 3, 4, 5, 6, 7, 8], autoAdvance=True)
 	while True:
 		RunSelector.selectNext()
 		if RunSelector.selectedOption == "~":
@@ -26,6 +28,10 @@ def main(robot : Robot):
 			Run5.runMain(robot)
 		elif RunSelector.selectedOption == 6:
 			Run6.runMain(robot)
+		elif RunSelector.selectedOption == 7:
+			Run7.runMain(robot)
+		elif RunSelector.selectedOption == 8:
+			Run8.runMain(robot)
 
 if __name__ == "__main__":
 	robot = Robot_config.config_2()
