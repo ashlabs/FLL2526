@@ -62,7 +62,7 @@ class BasicSelector:
 			print(f"Only one option, selected {self.options[0]}")
 			return self.options[0]
 		if self.AutoAdvance:
-			self.currentIndex += 1
+			self.currentIndex = (self.currentIndex + 1) % len(self.options)
 		self.showCurrentOption()
 		while True:
 			if Button.CENTER in self.hub.buttons.pressed():
