@@ -58,8 +58,8 @@ def runMain(robot: Robot):
 	Actions.forward(435)
 
 	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(robot.getArmSpeed(), 10, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed(), 10, wait=True)
+		robot.MainArm.run_target(robot.getArmSpeed(), 11, wait=False)
+		robot.SecondArm.run_target(robot.getArmSpeed(), 11, wait=True)
 
 	Actions.backward(48)
 
