@@ -45,12 +45,12 @@ def runMain(robot: Robot):
 	# 	while robot.MatColorSensor.color() != Color.WHITE:
 			# robot.Base.stop()
 		
-	Actions.backward(10)
+	Actions.backward(15)
 	Sounds.play_default_fast_ding_dong()
 	if robot.SecondArm is not None:
 		robot.SecondArm.run_target(robot.ArmSpeed, -75)
 	Sounds.play_default_fast_ding_dong()
-	Actions.forward(50)
+	Actions.forward(55)
 	Sounds.play_default_ding_dong()
 	if robot.SecondArm is not None:
 		robot.SecondArm.run_target(robot.ArmSpeed, -30)
