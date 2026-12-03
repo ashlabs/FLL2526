@@ -33,7 +33,7 @@ def runMain(robot: Robot):
 	# Start of root mission
 	Actions.left(45)
 
-	Actions.forward(700)
+	Actions.forward(685)
 
 	if robot.MainArm is not None and robot.SecondArm is not None:
 		robot.MainArm.run_target(robot.getArmSpeed() * 3, 100, wait=False)
@@ -41,13 +41,13 @@ def runMain(robot: Robot):
 
 		Actions.backward(45)
 
-		robot.MainArm.run_target(robot.getArmSpeed() * 3, 30, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 3, 30, wait=True)
+		robot.MainArm.run_target(robot.getArmSpeed() * 3, 20, wait=False)
+		robot.SecondArm.run_target(robot.getArmSpeed() * 3, 20, wait=True)
 
-		Actions.forward(35)
+		Actions.forward(30)
 		
 		robot.MainArm.run_target(robot.getArmSpeed() * 5, 90, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 90, wait=True)
+		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 85, wait=True)
 
 		# robot.MainArm.run_target(robot.getArmSpeed() * 3, 0, wait=False)
 		# robot.SecondArm.run_target(robot.getArmSpeed() * 3, 0, wait=True)
