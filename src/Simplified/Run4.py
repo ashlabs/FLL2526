@@ -27,7 +27,7 @@ def runMain(robot: Robot):
 	################################
 	# print(robot.MainArm.angle())
 
-
+	robot.Base.settings(975, 200)
 	Actions.forward(990)
 	Actions.backward(900)
 
