@@ -59,9 +59,9 @@ def runMain(robot: Robot):
 	Sounds.play_default_fast_ding_dong()
 	Actions.forward(205) # lift up
 	Sounds.play_waypoint_ding_dong()
-	if robot.SecondArm is not None:
-		robot.SecondArm.run_target(robot.ArmSpeed, 25)
-	Sounds.play_default_ding_dong()
+	# if robot.SecondArm is not None:
+	# 	robot.SecondArm.run_target(robot.ArmSpeed, 25)
+	# Sounds.play_default_ding_dong()
 
 	# Do mission
 
