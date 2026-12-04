@@ -9,11 +9,27 @@ import Run5 # Exploding seeds - Mission 02
 import Run6 # Biocentric Architecture - Mission 15 and home base 2
 import Run7 # Humongous Fungus and Leafcutter Frenzy and window to the past - Mission 07, 06, and 11
 import Run8 # Forest Elder - Mission 12
+import Run9 # Backup for platform. If vine + platform. does not work, use this run to do only platform
+
+# For all missions, consider these settings
+# robot.Base.settings(
+#     straight_speed=500,
+#     straight_acceleration=(200, 350), (acceleration and decelleration)
+#     turn_rate=100,
+#     turn_acceleration=(150, 250) (acceleration and decelleration)
+# )
+
+def stop_arm_for_swapping():
+	robot.MainArm.stop()
+	robot.SecondArm.stop()
 
 def main(robot : Robot):
-	RunSelector = BasicSelector(["~", 1, 2, 3, 4, 5, 6, 7, 8], autoAdvance=True)
+	
+	RunSelector = BasicSelector(["~", 1, 2, 3, 4, 5, 6, 7, 8, 9], autoAdvance=True)
 	while True:
 		RunSelector.selectNext()
+		# Free the arm motors to mounting
+		stop_arm_for_swapping()
 		if RunSelector.selectedOption == "~":
 			return
 		elif RunSelector.selectedOption ==  1:
@@ -32,6 +48,8 @@ def main(robot : Robot):
 			Run7.runMain(robot)
 		elif RunSelector.selectedOption == 8:
 			Run8.runMain(robot)
+		elif RunSelector.selectedOption == 9:
+			Run9.runMain(robot)
 
 if __name__ == "__main__":
 	robot = Robot_config.config_2()
