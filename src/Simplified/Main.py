@@ -27,9 +27,10 @@ def main(robot : Robot):
 	
 	RunSelector = BasicSelector(["~", 1, 2, 3, 4, 5, 6, 7, 8, 9], autoAdvance=True)
 	while True:
-		RunSelector.selectNext()
 		# Free the arm motors to mounting
 		stop_arm_for_swapping()
+		RunSelector.selectNext()
+		robot.reset()
 		if RunSelector.selectedOption == "~":
 			return
 		elif RunSelector.selectedOption ==  1:
