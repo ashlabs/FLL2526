@@ -50,18 +50,18 @@ def runMain(robot: Robot):
     # Lifting old tree stump
     robot.Base.settings(
         straight_speed=560,         # Slower linear speed (mm/s)
-        straight_acceleration=200,  # Slower acceleration (mm/s²)
+        straight_acceleration=300,  # Slower acceleration (mm/s²)
     )
     robot.SecondArm.reset_angle(0)
     robot.SecondArm.run_angle(500, 50)
-    Actions.forward(825)
-    Actions.right(98)
+    Actions.forward(840)
+    Actions.right(90)
     robot.SecondArm.run_angle(500, -50)
     Actions.forward(260)
     robot.SecondArm.run_angle(800, 80)
     Actions.backward(260)
-    Actions.left(98)
-    Actions.backward(825)
+    Actions.left(108)
+    Actions.backward(850)
 
 if __name__ == "__main__":
     runMain(Robot_config.prepare_robot_object())
