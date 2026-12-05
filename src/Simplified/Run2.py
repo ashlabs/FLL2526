@@ -57,4 +57,4 @@ def runMain(robot: Robot):
 	robot.reset()
 
 if __name__ == "__main__":
-	runMain(Robot_config.prepare_robot_object())
+	runMain(Robot_config.config_2())
