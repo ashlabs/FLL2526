@@ -1,7 +1,7 @@
 from Robot import Robot
 import Robot_config
-
-
+ 
+ 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # To make the robot move forward, you can use Actions.forward(distance).
 # To make the robot move backward, you can use Actions.backward(distance).
@@ -16,47 +16,51 @@ import Robot_config
 # To access robot functions while not in this function, pass Actions.robot, robot, or Actions into the other function.
 # Call Actions.robot.Base.use_gyro(True) to turn the gyro on and Actions.robot.Base.use_gyro(False) to turn it off.
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+ 
 def runMain(robot: Robot):
-	Actions = robot.QuickFunctions
+    Actions = robot.QuickFunctions
+ 
+ 
+    #Put your code here
+ 
+    ################################
+    #first two reps of flying seeds
+    ################################
+    robot.MainArm.reset_angle(0)
+    robot.MainArm.run_target(500, 30)
+    runs = [1]
+    Actions.forward(415)
 
-
-	#Put your code here
-
-	################################
-	#first two reps of flying seeds
-	################################
-	robot.MainArm.run_target(500, -43)
-	runs = [1,2]
-	Actions.forward(415)
-	for i in range(len(runs)):
-		robot.MainArm.run_angle(500,20)
-
-		Actions.backward(30)
-
-		robot.MainArm.run_angle(500, 15)
-
-		Actions.backward(50)
-
-		robot.MainArm.run_angle(500, -35)
-
-		Actions.forward(80)
-
-	################################
-	#Doing last rep of flying seeds
-	################################
-	robot.MainArm.run_angle(500,20)
-
-	Actions.backward(30)
-
-	robot.MainArm.run_angle(500, 15)
-
-	Actions.backward(50)
-
-	robot.MainArm.run_angle(500, -35)
-
-	Actions.backward(400)
-
+    for i in range(len(runs)):
+        robot.MainArm.run_angle(500,20)
+ 
+        Actions.backward(30)
+ 
+        robot.MainArm.run_angle(500, 15)
+ 
+        Actions.backward(50)
+ 
+        robot.MainArm.run_angle(500, -35)
+ 
+        Actions.forward(80)
+ 
+    ################################
+    #Doing last rep of flying seeds
+    ################################
+    robot.MainArm.run_angle(500,20)
+ 
+    Actions.backward(30)
+ 
+    robot.MainArm.run_angle(500, 15)
+ 
+    Actions.backward(50)
+ 
+    robot.MainArm.run_angle(500, -35)
+ 
+    Actions.backward(400)
+ 
 if __name__ == "__main__":
-
-	runMain(Robot_config.prepare_robot_object())
+ 
+    runMain(Robot_config.prepare_robot_object())
+ 
+ 
