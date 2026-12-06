@@ -32,7 +32,7 @@ def runMain(robot: Robot):
     Actions.forward(415)
 
     for i in range(len(runs)):
-        robot.MainArm.run_angle(500,20)
+        robot.MainArm.run_angle(500,30)
  
         Actions.backward(30)
  
@@ -40,7 +40,7 @@ def runMain(robot: Robot):
  
         Actions.backward(50)
  
-        robot.MainArm.run_angle(500, -35)
+        robot.MainArm.run_angle(500, -45)
  
         Actions.forward(80)
  
@@ -55,7 +55,7 @@ def runMain(robot: Robot):
  
     Actions.backward(50)
  
-    robot.MainArm.run_angle(500, -35)
+    robot.MainArm.run_angle(500, -45)
  
     Actions.backward(400)
  
