@@ -46,7 +46,12 @@ def runMain(robot: Robot):
     # settings(straight_speed, straight_acceleration, turn_rate, turn_acceleration)
     # Pybricks default straight_speed is usually around 400-500 mm/s.
     #Change the straigth_speed
-
+    robot.Base.settings(
+            straight_speed=560,         
+            straight_acceleration=150,  
+            turn_rate=150,              
+            turn_acceleration=125       
+        )
     # Start run towards mycellium
     # Arm has to be touching the mat at start
     # Lift arm to the right height
@@ -79,7 +84,7 @@ def runMain(robot: Robot):
         turn_rate=150,              
         turn_acceleration=125       
     )
-    Actions.forward(25)
+    Actions.forward(20)
     Actions.left(90)
     Actions.forward(1100)
 

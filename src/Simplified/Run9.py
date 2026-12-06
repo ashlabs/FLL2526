@@ -1,6 +1,5 @@
 from Robot import Robot
 import Robot_config
-from pybricks.tools import wait
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # To make the robot move forward, you can use Actions.forward(distance).
@@ -24,7 +23,7 @@ def runMain(robot: Robot):
 	if robot.Base is not None:
 		robot.Base.use_gyro(True)
 
-	robot.setSpeed(450)
+	robot.setSpeed(5000)
 
 	# Launched with: 45 degree jig
 
@@ -45,7 +44,7 @@ def runMain(robot: Robot):
 
 	# Go back
 	Actions.right(35)
-	robot.setSpeed(900)
+	robot.setSpeed(5000)
 	Actions.backward(790)
 	
 

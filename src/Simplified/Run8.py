@@ -54,14 +54,14 @@ def runMain(robot: Robot):
     )
     robot.SecondArm.reset_angle(0)
     robot.SecondArm.run_angle(500, 50)
-    Actions.forward(840)
-    Actions.right(90)
+    Actions.forward(845)
+    Actions.right(105)
     robot.SecondArm.run_angle(500, -50)
     Actions.forward(260)
     robot.SecondArm.run_angle(800, 80)
     Actions.backward(260)
-    Actions.left(108)
-    Actions.backward(850)
+    Actions.left(100)
+    Actions.backward(845)
 
 if __name__ == "__main__":
     runMain(Robot_config.prepare_robot_object())
