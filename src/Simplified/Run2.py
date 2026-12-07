@@ -23,7 +23,7 @@ def runMain(robot: Robot):
 	if robot.Base is not None:
 		robot.Base.use_gyro(True)
 
-	robot.setSpeed(550)
+	robot.setSpeed(750)
 
 	# Launched with: corner jig
 	Actions.forward(235)
@@ -47,17 +47,17 @@ def runMain(robot: Robot):
 		robot.MainArm.run_target(robot.getArmSpeed() * 5, 90, wait=False)
 		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 90, wait=True)
 
-	if robot.MainArm is not None and robot.SecondArm is not None:
+	# if robot.MainArm is not None and robot.SecondArm is not None:
 	
-		Actions.backward(100)
+	# 	Actions.backward(100)
 		
-		robot.MainArm.run_target(robot.getArmSpeed() * 3, 15, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 3, 15, wait=True)
+	# 	robot.MainArm.run_target(robot.getArmSpeed() * 3, 15, wait=False)
+	# 	robot.SecondArm.run_target(robot.getArmSpeed() * 3, 15, wait=True)
 	
-		Actions.forward(85)
+	# 	Actions.forward(85)
 	
-		robot.MainArm.run_target(robot.getArmSpeed() * 5, 90, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 90, wait=True)
+	# 	robot.MainArm.run_target(robot.getArmSpeed() * 5, 90, wait=False)
+	# 	robot.SecondArm.run_target(robot.getArmSpeed() * 5, 90, wait=True)
 
 
 	Actions.backward(680)
