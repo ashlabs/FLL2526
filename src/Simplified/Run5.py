@@ -26,11 +26,12 @@ def runMain(robot: Robot):
     ################################
     #first two reps of flying seeds
     ################################
-    robot.Base.settings(500, 100)
+    robot.Base.use_gyro(True)
+    robot.Base.settings(500, 700)
     robot.MainArm.reset_angle(0)
     robot.MainArm.run_target(500, 30)
     runs = [1]
-    Actions.forward(415)
+    Actions.forward(445)
 
     for i in range(len(runs)):
         robot.MainArm.run_angle(500,30)
@@ -57,6 +58,7 @@ def runMain(robot: Robot):
     Actions.backward(50)
  
     robot.MainArm.run_angle(500, -45)
+    robot.Base.use_gyro(False)
  
     Actions.backward(400)
  
