@@ -55,7 +55,7 @@ def runMain(robot: Robot):
     # Start run towards mycellium
     # Arm has to be touching the mat at start
     # Lift arm to the right height
-    robot.MainArm.run_angle(200, 40)
+    robot.MainArm.run_angle(200, 50)
     # Move forward
     Actions.forward(880)
     # Flip the mycellium
@@ -84,7 +84,7 @@ def runMain(robot: Robot):
         turn_rate=150,              
         turn_acceleration=125       
     )
-    Actions.forward(20)
+    Actions.forward(25)
     Actions.left(90)
     Actions.forward(1100)
 
