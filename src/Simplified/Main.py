@@ -26,7 +26,7 @@ def stop_arm_for_swapping():
 
 def main(robot : Robot):
 	
-	RunSelector = BasicSelector(["~", 7, 8, 1, 2, 3, 4, 5, 6, 9, 10], autoAdvance=True)
+	RunSelector = BasicSelector(["~", 7, 8, 10, 4, 5, 2, 3, 1, 9, 6], autoAdvance=True)
 
 	while True:
 		# Free the arm motors to mounting
