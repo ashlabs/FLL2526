@@ -20,6 +20,7 @@ import RunCross # Cross - Mission 10
 # )
 
 def stop_arm_for_swapping():
+	robot.reset()
 	robot.MainArm.stop()
 	robot.SecondArm.stop()
 
