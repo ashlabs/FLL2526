@@ -26,7 +26,7 @@ def runMain(robot: Robot):
     ################################
     #first two reps of flying seeds
     ################################
-    robot.Base.settings(150, 700)
+    robot.Base.settings(200, 900)
 
     robot.MainArm.reset_angle(0)
     robot.MainArm.run_target(500, 30)
