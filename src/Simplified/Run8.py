@@ -54,7 +54,7 @@ def runMain(robot: Robot):
     )
     robot.SecondArm.reset_angle(0)
     robot.SecondArm.run_angle(800, 50)
-    Actions.forward(860)
+    Actions.forward(840)
     Actions.right(90)
     robot.SecondArm.run_angle(800, -50)
     Actions.forward(260)
