@@ -41,6 +41,7 @@ def run_arm_angle(arm, speed: int, delta_degrees: int, wait: bool = True):
 
 def runMain(robot: Robot):
     Actions = robot.QuickFunctions
+    robot.Base.use_gyro(True)
 
     # Configure the robot to go slower (Adjust numbers as needed)
     # settings(straight_speed, straight_acceleration, turn_rate, turn_acceleration)
@@ -54,7 +55,7 @@ def runMain(robot: Robot):
     )
     robot.SecondArm.reset_angle(0)
     robot.SecondArm.run_angle(800, 50)
-    Actions.forward(840)
+    Actions.forward(860)
     Actions.right(90)
     robot.SecondArm.run_angle(800, -50)
     Actions.forward(260)

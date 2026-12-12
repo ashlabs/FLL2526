@@ -42,6 +42,9 @@ def run_arm_angle(arm, speed: int, delta_degrees: int, wait: bool = True):
 def runMain(robot: Robot):
     Actions = robot.QuickFunctions
 
+    if robot.Base is not None:
+        robot.Base.use_gyro(True)
+
     # Configure the robot to go slower (Adjust numbers as needed)
     # settings(straight_speed, straight_acceleration, turn_rate, turn_acceleration)
     # Pybricks default straight_speed is usually around 400-500 mm/s.
@@ -55,7 +58,7 @@ def runMain(robot: Robot):
     # Start run towards mycellium
     # Arm has to be touching the mat at start
     # Lift arm to the right height
-    robot.MainArm.run_angle(200, 50)
+    robot.MainArm.run_angle(200, 45)
     # Move forward
     Actions.forward(880)
     # Flip the mycellium
@@ -66,7 +69,7 @@ def runMain(robot: Robot):
     Actions.backward(110)
     # Turn left to head towards leaf cutter
     Actions.left(90)
-    Actions.forward(400)
+    Actions.forward(390)
     Actions.left(50)
     robot.Base.settings(
         straight_speed=150,         
@@ -75,7 +78,7 @@ def runMain(robot: Robot):
         turn_acceleration=125       
     )
     # Push leaves
-    Actions.backward(138)
+    Actions.backward(110)
 
     # Start heading toward window to the past
     robot.Base.settings(
@@ -84,9 +87,11 @@ def runMain(robot: Robot):
         turn_rate=150,              
         turn_acceleration=125       
     )
-    Actions.forward(25)
+    Actions.forward(40)
     Actions.left(90)
     Actions.forward(1100)
+    if robot.Base is not None:
+        robot.Base.use_gyro(True)
 
 
 if __name__ == "__main__":

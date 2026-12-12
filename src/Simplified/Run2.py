@@ -20,45 +20,45 @@ def runMain(robot: Robot):
 	robot.reset()
 	Actions = robot.QuickFunctions
 
-	if robot.Base is not None:
-		robot.Base.use_gyro(True)
+	# if robot.Base is not None:
+	robot.Base.use_gyro(True)
 
-	robot.setSpeed(900)
+	# robot.Base.settings(900, 800) # 560, 150
+	robot.Base.settings(560, 150) # 560, 150
 
 	# Launched with: corner jig
-	Actions.forward(235)
+	# Actions.forward(235)
 
 	# Start of root mission
-	Actions.left(45)
+	# Actions.left(45)
 
-	Actions.forward(685)
+	Actions.forward(885)
 
 	if robot.MainArm is not None and robot.SecondArm is not None:
-
-		robot.MainArm.run_target(robot.getArmSpeed() * 5, 100, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 100, wait=True)
+		# robot.MainArm.run_target(robot.getArmSpeed() * 5, 100, wait=False)
+		# robot.SecondArm.run_target(robot.getArmSpeed() * 5, 100, wait=True)
+		robot.MainArm.run_target(800, 100, wait=False)
+		robot.SecondArm.run_target(800, 100, wait=True)
 
 		Actions.backward(100)
 
-		robot.MainArm.run_target(robot.getArmSpeed() * 3, 15, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 3, 15, wait=True)
+		robot.MainArm.run_target(800, 15, wait=False)
+		robot.SecondArm.run_target(800, 15, wait=True)
 
-		Actions.forward(90)
+		Actions.forward(85)
 
-		robot.MainArm.run_target(robot.getArmSpeed() * 5, 90, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 90, wait=True)
-
-	if robot.MainArm is not None and robot.SecondArm is not None:
+		robot.MainArm.run_target(800, 90, wait=False)
+		robot.SecondArm.run_target(800, 90, wait=True)
 	
-		Actions.backward(100)
+		Actions.backward(85)
 		
-		robot.MainArm.run_target(robot.getArmSpeed() * 3, 15, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 3, 15, wait=True)
+		robot.MainArm.run_target(800, 15, wait=False)
+		robot.SecondArm.run_target(800, 15, wait=True)
 	
-		Actions.forward(90)
+		Actions.forward(120) # 85
 	
-		robot.MainArm.run_target(robot.getArmSpeed() * 5, 110, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed() * 5, 110, wait=True)
+		robot.MainArm.run_target(800, 90, wait=False)
+		robot.SecondArm.run_target(800, 90, wait=True)
 
 
 	Actions.backward(680)

@@ -48,23 +48,23 @@ def runMain(robot: Robot):
 
 	# Try 2
 
-	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(robot.getArmSpeed(), 90, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed(), 90, wait=True)
+	# if robot.MainArm is not None and robot.SecondArm is not None:
+	# 	robot.MainArm.run_target(robot.getArmSpeed(), 90, wait=False)
+	# 	robot.SecondArm.run_target(robot.getArmSpeed(), 90, wait=True)
 
-	Actions.forward(430)
+	# Actions.forward(430)
 
-	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(robot.getArmSpeed(), 11, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed(), 11, wait=True)
+	# if robot.MainArm is not None and robot.SecondArm is not None:
+	# 	robot.MainArm.run_target(robot.getArmSpeed(), 11, wait=False)
+	# 	robot.SecondArm.run_target(robot.getArmSpeed(), 11, wait=True)
 
-	Actions.backward(55)
+	# Actions.backward(55)
 
-	if robot.MainArm is not None and robot.SecondArm is not None:
-		robot.MainArm.run_target(robot.getArmSpeed(), 0, wait=False)
-		robot.SecondArm.run_target(robot.getArmSpeed(), 0, wait=True)
+	# if robot.MainArm is not None and robot.SecondArm is not None:
+	# 	robot.MainArm.run_target(robot.getArmSpeed(), 0, wait=False)
+	# 	robot.SecondArm.run_target(robot.getArmSpeed(), 0, wait=True)
 
-	Actions.backward(400)
+	# Actions.backward(400)
 
 	robot.reset()
 
